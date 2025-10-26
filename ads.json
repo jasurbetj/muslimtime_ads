@@ -1,0 +1,15 @@
+{
+  "ads": [
+    {
+      "type": "text",
+      "title": "🌙 Namoz vaqtlari ilovasini baholang!",
+      "subtitle": "Eng foydali ilovamizni yuklab oling!",
+      "link": "https://play.google.com/store/apps/details?id=com.muslimtime.app"
+    },
+    {
+      "type": "image",
+      "image": "https://i.ibb.co/YZTcXjh/namoz-banner.jpg",
+      "link": "https://muslim.uz"
+    }
+  ]
+}
